@@ -1,5 +1,6 @@
 import { BookOpen, ArrowUpRight, ShieldCheck, CheckCircle2, AlertCircle, FileText, ArrowRight, HelpCircle } from "lucide-react";
 import { destination } from "@/components/service-features";
+import { LandlordNewsCarousel } from "@/components/landlord-news-carousel";
 
 const asset = (path: string) =>
   `${import.meta.env.BASE_URL}${path.replace(/^\//, "")}`;
@@ -167,6 +168,8 @@ export function LandlordGuidance() {
             </p>
           </div>
         </div>
+
+        <LandlordNewsCarousel />
 
         <div className="renter-resources" aria-labelledby="renter-title">
           <div className="section-head" style={{ marginBottom: '24px' }}>

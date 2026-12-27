@@ -1,0 +1,75 @@
+name: Update UK Landlord News Feed
+
+on:
+  schedule:
+    # Runs automatically every 6 hours to pull new UK landlord stories
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "uk-landlord-news-feed"
+  cancel-in-progress: false
+
+jobs:
+  update-news:
+    runs-on: ubuntu-latest
+    outputs:
+      changed: ${{ steps.commit.outputs.changed }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Fetch latest UK landlord news (Oxylabs / Google News UK)
+        env:
+          # Optional: add OXYLABS_USERNAME and OXYLABS_PASSWORD in repo Secrets
+          # to use Oxylabs Google News Scraper API (https://github.com/oxylabs/google-news-scraper).
+          # Falls back automatically to Google News UK RSS + specialist UK landlord feeds.
+          OXYLABS_USERNAME: ${{ secrets.OXYLABS_USERNAME }}
+          OXYLABS_PASSWORD: ${{ secrets.OXYLABS_PASSWORD }}
+        run: node scripts/fetch-uk-landlord-news.mjs
+
+      - name: Commit and push if new stories arrived
+        id: commit
+        run: |
+          NEWS_FILE="artifacts/letvest-property/public/data/uk-landlord-news.json"
+          if [ ! -f "$NEWS_FILE" ]; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+
+          # Only commit & redeploy if actual article content changed (ignore timestamp-only diffs)
+          if git show HEAD:"$NEWS_FILE" >/dev/null 2>&1; then
+            OLD_HASH=$(git show HEAD:"$NEWS_FILE" | node -e "const d=JSON.parse(require('fs').readFileSync(0,'utf8')); console.log(JSON.stringify(d.articles));")
+            NEW_HASH=$(node -e "const d=JSON.parse(require('fs').readFileSync('$NEWS_FILE','utf8')); console.log(JSON.stringify(d.articles));")
+            if [ "$OLD_HASH" = "$NEW_HASH" ]; then
+              echo "No new UK landlord stories detected. Skipping commit."
+              echo "changed=false" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$NEWS_FILE"
+          git commit -m "chore(news): update live UK landlord news feed"
+          git push origin HEAD:main
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+  redeploy-site:
+    needs: update-news
+    if: needs.update-news.outputs.changed == 'true'
+    uses: ./.github/workflows/deploy.yml
+    permissions:
+      contents: write
+      pages: write
+      id-token: write
