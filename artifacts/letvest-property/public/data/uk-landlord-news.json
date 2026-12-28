@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T18:56:11.138Z",
+  "updatedAt": "2026-12-28T03:53:45.913Z",
   "provider": "Google News UK + Specialist UK Landlord Feeds",
   "scraperReference": "https://github.com/oxylabs/google-news-scraper",
   "articleCount": 12,
@@ -68,7 +68,18 @@
       "publishedAt": "2026-12-24T00:06:00.000Z",
       "url": "https://www.landlordtoday.co.uk/breaking-news/2026/12/private-landlord-sets-up-a-good-landlord-standard/",
       "image": "https://www.landlordtoday.co.uk/wp-content/uploads/sites/3/shutterstock_2418667037.jpg",
-      "fallbackImage": "images/south-downs-cottage.jpg"
+      "fallbackImage": "images/uk-home-lettings.jpg"
+    },
+    {
+      "id": "uk-news-24cbfea56c",
+      "title": "Database Rumpus – NRLA and government in legal standoff",
+      "summary": "There appears to be a legal standoff over the festive period between government and the National Residential Landlords Association (NRLA). In recent days the government at last responded to the NRLA’s…",
+      "source": "Landlord Today",
+      "category": "Market & Finance",
+      "publishedAt": "2026-12-24T00:05:00.000Z",
+      "url": "https://www.landlordtoday.co.uk/breaking-news/2026/12/database-rumpus-nrla-and-government-in-legal-standoff/",
+      "image": "https://www.landlordtoday.co.uk/wp-content/uploads/sites/3/shutterstock_302793251.jpg",
+      "fallbackImage": "images/sussex-coast.jpg"
     },
     {
       "id": "uk-news-e091c70480",
@@ -82,17 +93,6 @@
       "fallbackImage": "images/about-home.jpg"
     },
     {
-      "id": "uk-news-24cbfea56c",
-      "title": "Database Rumpus – NRLA and government in legal standoff",
-      "summary": "There appears to be a legal standoff over the festive period between government and the National Residential Landlords Association (NRLA). In recent days the government at last responded to the NRLA’s…",
-      "source": "Landlord Today",
-      "category": "Market & Finance",
-      "publishedAt": "2026-12-24T00:05:00.000Z",
-      "url": "https://www.landlordtoday.co.uk/breaking-news/2026/12/database-rumpus-nrla-and-government-in-legal-standoff/",
-      "image": "https://www.landlordtoday.co.uk/wp-content/uploads/sites/3/shutterstock_302793251.jpg",
-      "fallbackImage": "images/south-downs-cottage.jpg"
-    },
-    {
       "id": "uk-news-8ac2609b63",
       "title": "More agency acquisitions and takeovers in 2027 – forecast",
       "summary": "The forecast comes from Goodlord",
@@ -101,18 +101,7 @@
       "publishedAt": "2026-12-24T00:05:00.000Z",
       "url": "https://www.lettingagenttoday.co.uk/breaking-news/2026/12/more-lettings-agency-acquisitions-and-takeovers-in-2027-forecast/",
       "image": "https://www.lettingagenttoday.co.uk/wp-content/uploads/sites/2/shutterstock_2103114065-1.jpg",
-      "fallbackImage": "images/sussex-coast.jpg"
-    },
-    {
-      "id": "uk-news-0777a75940",
-      "title": "Has anyone obtained a paper copy of the PRS database entry?",
-      "summary": "Hello, Property118 readers. Has anyone managed to get a copy of the paper form yet? The post Has anyone obtained a paper copy of the PRS database entry? appeared first on Property118 .",
-      "source": "Property118",
-      "category": "Market & Finance",
-      "publishedAt": "2026-12-24T00:04:00.000Z",
-      "url": "https://www.property118.com/has-anyone-obtained-a-paper-copy-of-the-prs-database-entry/",
-      "image": "https://www.property118.com/wp-content/uploads/2026/12/PRS-Database_-Behind-Barrier.png",
-      "fallbackImage": "images/semi-detached-rent.jpg"
+      "fallbackImage": "images/south-downs-cottage.jpg"
     },
     {
       "id": "uk-news-46dddbac2b",
@@ -124,6 +113,17 @@
       "url": "https://www.landlordtoday.co.uk/breaking-news/2026/12/damp-and-mould-are-top-rental-priorities-say-letting-agents/",
       "image": "https://www.landlordtoday.co.uk/wp-content/uploads/sites/3/shutterstock_2235982979.jpg",
       "fallbackImage": "images/semi-detached-lettings.jpg"
+    },
+    {
+      "id": "uk-news-0777a75940",
+      "title": "Has anyone obtained a paper copy of the PRS database entry?",
+      "summary": "Hello, Property118 readers. Has anyone managed to get a copy of the paper form yet? The post Has anyone obtained a paper copy of the PRS database entry? appeared first on Property118 .",
+      "source": "Property118",
+      "category": "Market & Finance",
+      "publishedAt": "2026-12-24T00:04:00.000Z",
+      "url": "https://www.property118.com/has-anyone-obtained-a-paper-copy-of-the-prs-database-entry/",
+      "image": "https://www.property118.com/wp-content/uploads/2026/12/PRS-Database_-Behind-Barrier.png",
+      "fallbackImage": "images/semi-detached-rent.jpg"
     },
     {
       "id": "uk-news-3887087ade",
