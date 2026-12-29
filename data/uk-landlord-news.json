@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T03:53:45.913Z",
+  "updatedAt": "2026-12-28T15:06:40.716Z",
   "provider": "Google News UK + Specialist UK Landlord Feeds",
   "scraperReference": "https://github.com/oxylabs/google-news-scraper",
   "articleCount": 12,
@@ -68,7 +68,7 @@
       "publishedAt": "2026-12-24T00:06:00.000Z",
       "url": "https://www.landlordtoday.co.uk/breaking-news/2026/12/private-landlord-sets-up-a-good-landlord-standard/",
       "image": "https://www.landlordtoday.co.uk/wp-content/uploads/sites/3/shutterstock_2418667037.jpg",
-      "fallbackImage": "images/uk-home-lettings.jpg"
+      "fallbackImage": "images/south-downs-cottage.jpg"
     },
     {
       "id": "uk-news-24cbfea56c",
@@ -82,6 +82,17 @@
       "fallbackImage": "images/sussex-coast.jpg"
     },
     {
+      "id": "uk-news-8ac2609b63",
+      "title": "More agency acquisitions and takeovers in 2027 – forecast",
+      "summary": "The forecast comes from Goodlord",
+      "source": "Letting Agent Today",
+      "category": "Market & Finance",
+      "publishedAt": "2026-12-24T00:05:00.000Z",
+      "url": "https://www.lettingagenttoday.co.uk/breaking-news/2026/12/more-lettings-agency-acquisitions-and-takeovers-in-2027-forecast/",
+      "image": "https://www.lettingagenttoday.co.uk/wp-content/uploads/sites/2/shutterstock_2103114065-1.jpg",
+      "fallbackImage": "images/semi-detached-rent.jpg"
+    },
+    {
       "id": "uk-news-e091c70480",
       "title": "Government dismisses fears of landlord exodus over EPC C targets",
       "summary": "A government minister has rejected claims that EPC C targets could trigger a landlord exodus, saying the proposals have been welcomed by both landlord and tenant groups. In a written parliamentary answer,…",
@@ -91,17 +102,6 @@
       "url": "https://www.property118.com/government-dismisses-fears-of-landlord-exodus-over-epc-c-targets/",
       "image": "https://www.property118.com/wp-content/uploads/2026/12/Leaving-Home-with-a-Green-Energy-Rating.png",
       "fallbackImage": "images/about-home.jpg"
-    },
-    {
-      "id": "uk-news-8ac2609b63",
-      "title": "More agency acquisitions and takeovers in 2027 – forecast",
-      "summary": "The forecast comes from Goodlord",
-      "source": "Letting Agent Today",
-      "category": "Market & Finance",
-      "publishedAt": "2026-12-24T00:05:00.000Z",
-      "url": "https://www.lettingagenttoday.co.uk/breaking-news/2026/12/more-lettings-agency-acquisitions-and-takeovers-in-2027-forecast/",
-      "image": "https://www.lettingagenttoday.co.uk/wp-content/uploads/sites/2/shutterstock_2103114065-1.jpg",
-      "fallbackImage": "images/south-downs-cottage.jpg"
     },
     {
       "id": "uk-news-46dddbac2b",
@@ -115,6 +115,17 @@
       "fallbackImage": "images/semi-detached-lettings.jpg"
     },
     {
+      "id": "uk-news-3887087ade",
+      "title": "Evictions plummet since Renters Rights Act introduction",
+      "summary": "Generation Rent has campaigned for the end of Section 21 eviction powers",
+      "source": "Letting Agent Today",
+      "category": "Legislation",
+      "publishedAt": "2026-12-24T00:04:00.000Z",
+      "url": "https://www.lettingagenttoday.co.uk/breaking-news/2026/12/evictions-plummet-since-renters-rights-act-introduction/",
+      "image": "https://www.lettingagenttoday.co.uk/wp-content/uploads/sites/2/shutterstock_2295879361.jpg",
+      "fallbackImage": "images/home-in-safe-hands.jpg"
+    },
+    {
       "id": "uk-news-0777a75940",
       "title": "Has anyone obtained a paper copy of the PRS database entry?",
       "summary": "Hello, Property118 readers. Has anyone managed to get a copy of the paper form yet? The post Has anyone obtained a paper copy of the PRS database entry? appeared first on Property118 .",
@@ -124,17 +135,6 @@
       "url": "https://www.property118.com/has-anyone-obtained-a-paper-copy-of-the-prs-database-entry/",
       "image": "https://www.property118.com/wp-content/uploads/2026/12/PRS-Database_-Behind-Barrier.png",
       "fallbackImage": "images/semi-detached-rent.jpg"
-    },
-    {
-      "id": "uk-news-3887087ade",
-      "title": "Evictions plummet since Renters Rights Act introduction",
-      "summary": "Generation Rent has campaigned for the end of Section 21 eviction powers",
-      "source": "Letting Agent Today",
-      "category": "Legislation",
-      "publishedAt": "2026-12-24T00:04:00.000Z",
-      "url": "https://www.lettingagenttoday.co.uk/breaking-news/2026/12/evictions-plummet-since-renters-rights-act-introduction/",
-      "image": "https://www.lettingagenttoday.co.uk/wp-content/uploads/sites/2/shutterstock_2295879361.jpg",
-      "fallbackImage": "images/english-brick-homes.jpg"
     }
   ]
 }
