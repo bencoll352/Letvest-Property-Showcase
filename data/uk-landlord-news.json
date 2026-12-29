@@ -1,9 +1,64 @@
 {
-  "updatedAt": "2026-12-28T15:06:40.716Z",
+  "updatedAt": "2026-12-29T01:22:17.579Z",
   "provider": "Google News UK + Specialist UK Landlord Feeds",
   "scraperReference": "https://github.com/oxylabs/google-news-scraper",
   "articleCount": 12,
   "articles": [
+    {
+      "id": "uk-news-bfb57cb066",
+      "title": "Landlords lose thousands of pounds as tribunal delays leave rent increases in limbo",
+      "summary": "Landlords are losing thousands of pounds in rental income as court delays prevent approved rent increases from taking effect, according to a report by The Telegraph. The newspaper reveals landlords have…",
+      "source": "Property118",
+      "category": "Legislation",
+      "publishedAt": "2026-12-29T00:10:00.000Z",
+      "url": "https://www.property118.com/landlords-lose-thousands-of-pounds-as-tribunal-delays-leave-rent-increases-in-limbo/",
+      "image": "https://www.property118.com/wp-content/uploads/2026/12/Cracked-Courthouse-with-Flying-50-Notes1.png",
+      "fallbackImage": "images/landlord-guides-hero.png"
+    },
+    {
+      "id": "uk-news-b6b29e166b",
+      "title": "Industry experts warn 12-month re-letting ban will worsen housing crisis",
+      "summary": "Property experts have warned that the 12-month re-letting ban is proving to be a “thorn in the side for landlords”, with perfectly good homes at risk of standing empty for a year amid an ongoing housing…",
+      "source": "Property118",
+      "category": "Market & Finance",
+      "publishedAt": "2026-12-29T00:10:00.000Z",
+      "url": "https://www.property118.com/industry-experts-warn-12-month-re-letting-ban-will-worsen-housing-crisis/",
+      "image": "https://www.property118.com/wp-content/uploads/2026/12/Home-on-a-12-Month-Pause.png",
+      "fallbackImage": "images/uk-home-lettings.jpg"
+    },
+    {
+      "id": "uk-news-3306f75ebe",
+      "title": "A fresh start for landlords in 2027",
+      "summary": "With Christmas over for another year and all eyes turned towards the New Year, could now be the ideal time to give yourself a fresh start by selling one or more of your buy-to-lets? 2026 was another tough…",
+      "source": "Property118",
+      "category": "Market & Finance",
+      "publishedAt": "2026-12-29T00:07:00.000Z",
+      "url": "https://www.property118.com/a-fresh-start-for-landlords-in-2027/",
+      "image": "https://www.property118.com/wp-content/uploads/2026/12/2027-Neon-Power-Button.png",
+      "fallbackImage": "images/semi-detached-rent.jpg"
+    },
+    {
+      "id": "uk-news-4c4ee073bd",
+      "title": "Will it be worth investing in HMOs in the future?",
+      "summary": "For many years, houses in multiple occupation (HMOs) have been regarded as one of the more profitable forms of residential property investment. Although they required considerably more management than…",
+      "source": "Property118",
+      "category": "HMO & Licensing",
+      "publishedAt": "2026-12-29T00:05:00.000Z",
+      "url": "https://www.property118.com/will-it-be-worth-investing-in-hmos-in-the-future/",
+      "image": "https://www.property118.com/wp-content/uploads/2026/12/HMO-Investment-Returns-Concept.png",
+      "fallbackImage": "images/rent-to-rent-terrace.png"
+    },
+    {
+      "id": "uk-news-9a8e27897f",
+      "title": "Welsh tax reforms risk creating uncertainty for property sector – Propertymark",
+      "summary": "An industry body has raised concerns over the Welsh government’s plans to reform the Welsh tax system, urging ministers to protect landlords. Propertymark has given evidence to the Senedd on the proposed…",
+      "source": "Property118",
+      "category": "Legislation",
+      "publishedAt": "2026-12-29T00:01:00.000Z",
+      "url": "https://www.property118.com/welsh-tax-reforms-risk-creating-uncertainty-for-property-sector-propertymark/",
+      "image": "https://www.property118.com/wp-content/uploads/2026/12/Welsh-Tax-Reform-in-the-Fog.png",
+      "fallbackImage": "images/english-brick-homes.jpg"
+    },
     {
       "id": "uk-news-16c7a6dc03",
       "title": "Landlords’ data to stay on PRS database for five years even after leaving rental market",
@@ -13,7 +68,7 @@
       "publishedAt": "2026-12-24T10:07:00.000Z",
       "url": "https://www.property118.com/landlords-data-to-stay-on-prs-database-for-five-years-even-after-leaving-rental-market/",
       "image": "https://www.property118.com/wp-content/uploads/2026/12/Five-Year-Data-Retention-Filing-Cabinet.png",
-      "fallbackImage": "images/landlord-guides-hero.png"
+      "fallbackImage": "images/home-in-safe-hands.jpg"
     },
     {
       "id": "uk-news-d88d7c8d72",
@@ -24,7 +79,7 @@
       "publishedAt": "2026-12-24T09:48:00.000Z",
       "url": "https://www.property118.com/a-christmas-message-for-all-property118-landlords/",
       "image": "https://www.property118.com/wp-content/uploads/2026/05/landlord-Crusader.png",
-      "fallbackImage": "images/uk-home-lettings.jpg"
+      "fallbackImage": "images/sussex-coast.jpg"
     },
     {
       "id": "uk-news-1fb1f6ae81",
@@ -35,7 +90,7 @@
       "publishedAt": "2026-12-24T00:30:45.000Z",
       "url": "https://propertyindustryeye.com/tenants-sit-tight-as-competition-for-rental-homes-intensifies/",
       "image": "https://storage.googleapis.com/eye-prod-media-assets/uploads/2026/10/Houses--336x221.jpeg",
-      "fallbackImage": "images/english-brick-homes.jpg"
+      "fallbackImage": "images/landlord-guides-hero.png"
     },
     {
       "id": "uk-news-bde43a22e5",
@@ -46,7 +101,7 @@
       "publishedAt": "2026-12-24T00:18:00.000Z",
       "url": "https://propertyindustryeye.com/landlords-expect-letting-agents-to-shoulder-licensing-burden-at-no-extra-cost/",
       "image": "https://storage.googleapis.com/eye-prod-media-assets/uploads/2026/10/Money-property-336x224.jpg",
-      "fallbackImage": "images/rent-to-rent-terrace.png"
+      "fallbackImage": "images/modern-apartment.jpg"
     },
     {
       "id": "uk-news-fc9aeada44",
@@ -57,7 +112,7 @@
       "publishedAt": "2026-12-24T00:12:15.000Z",
       "url": "https://propertyindustryeye.com/almost-two-thirds-of-landlords-lack-understanding-of-renters-rights-act-changes/",
       "image": "https://propertyindustryeye.com/wp-content/uploads/2021/05/Rent.jpg",
-      "fallbackImage": "images/home-in-safe-hands.jpg"
+      "fallbackImage": "images/english-brick-homes.jpg"
     },
     {
       "id": "uk-news-19a5b16bbc",
@@ -68,29 +123,7 @@
       "publishedAt": "2026-12-24T00:06:00.000Z",
       "url": "https://www.landlordtoday.co.uk/breaking-news/2026/12/private-landlord-sets-up-a-good-landlord-standard/",
       "image": "https://www.landlordtoday.co.uk/wp-content/uploads/sites/3/shutterstock_2418667037.jpg",
-      "fallbackImage": "images/south-downs-cottage.jpg"
-    },
-    {
-      "id": "uk-news-24cbfea56c",
-      "title": "Database Rumpus – NRLA and government in legal standoff",
-      "summary": "There appears to be a legal standoff over the festive period between government and the National Residential Landlords Association (NRLA). In recent days the government at last responded to the NRLA’s…",
-      "source": "Landlord Today",
-      "category": "Market & Finance",
-      "publishedAt": "2026-12-24T00:05:00.000Z",
-      "url": "https://www.landlordtoday.co.uk/breaking-news/2026/12/database-rumpus-nrla-and-government-in-legal-standoff/",
-      "image": "https://www.landlordtoday.co.uk/wp-content/uploads/sites/3/shutterstock_302793251.jpg",
-      "fallbackImage": "images/sussex-coast.jpg"
-    },
-    {
-      "id": "uk-news-8ac2609b63",
-      "title": "More agency acquisitions and takeovers in 2027 – forecast",
-      "summary": "The forecast comes from Goodlord",
-      "source": "Letting Agent Today",
-      "category": "Market & Finance",
-      "publishedAt": "2026-12-24T00:05:00.000Z",
-      "url": "https://www.lettingagenttoday.co.uk/breaking-news/2026/12/more-lettings-agency-acquisitions-and-takeovers-in-2027-forecast/",
-      "image": "https://www.lettingagenttoday.co.uk/wp-content/uploads/sites/2/shutterstock_2103114065-1.jpg",
-      "fallbackImage": "images/semi-detached-rent.jpg"
+      "fallbackImage": "images/uk-home-lettings.jpg"
     },
     {
       "id": "uk-news-e091c70480",
@@ -102,39 +135,6 @@
       "url": "https://www.property118.com/government-dismisses-fears-of-landlord-exodus-over-epc-c-targets/",
       "image": "https://www.property118.com/wp-content/uploads/2026/12/Leaving-Home-with-a-Green-Energy-Rating.png",
       "fallbackImage": "images/about-home.jpg"
-    },
-    {
-      "id": "uk-news-46dddbac2b",
-      "title": "Damp and mould are top rental priorities, say letting agents",
-      "summary": "Propertymark has told the government to make these issues top priorities",
-      "source": "Landlord Today",
-      "category": "Compliance & Safety",
-      "publishedAt": "2026-12-24T00:04:00.000Z",
-      "url": "https://www.landlordtoday.co.uk/breaking-news/2026/12/damp-and-mould-are-top-rental-priorities-say-letting-agents/",
-      "image": "https://www.landlordtoday.co.uk/wp-content/uploads/sites/3/shutterstock_2235982979.jpg",
-      "fallbackImage": "images/semi-detached-lettings.jpg"
-    },
-    {
-      "id": "uk-news-3887087ade",
-      "title": "Evictions plummet since Renters Rights Act introduction",
-      "summary": "Generation Rent has campaigned for the end of Section 21 eviction powers",
-      "source": "Letting Agent Today",
-      "category": "Legislation",
-      "publishedAt": "2026-12-24T00:04:00.000Z",
-      "url": "https://www.lettingagenttoday.co.uk/breaking-news/2026/12/evictions-plummet-since-renters-rights-act-introduction/",
-      "image": "https://www.lettingagenttoday.co.uk/wp-content/uploads/sites/2/shutterstock_2295879361.jpg",
-      "fallbackImage": "images/home-in-safe-hands.jpg"
-    },
-    {
-      "id": "uk-news-0777a75940",
-      "title": "Has anyone obtained a paper copy of the PRS database entry?",
-      "summary": "Hello, Property118 readers. Has anyone managed to get a copy of the paper form yet? The post Has anyone obtained a paper copy of the PRS database entry? appeared first on Property118 .",
-      "source": "Property118",
-      "category": "Market & Finance",
-      "publishedAt": "2026-12-24T00:04:00.000Z",
-      "url": "https://www.property118.com/has-anyone-obtained-a-paper-copy-of-the-prs-database-entry/",
-      "image": "https://www.property118.com/wp-content/uploads/2026/12/PRS-Database_-Behind-Barrier.png",
-      "fallbackImage": "images/semi-detached-rent.jpg"
     }
   ]
 }
