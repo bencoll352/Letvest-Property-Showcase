@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T14:13:58.805Z",
+  "updatedAt": "2026-12-29T22:56:40.148Z",
   "provider": "Google News UK + Specialist UK Landlord Feeds",
   "scraperReference": "https://github.com/oxylabs/google-news-scraper",
   "articleCount": 12,
@@ -57,7 +57,7 @@
       "publishedAt": "2026-12-29T00:07:00.000Z",
       "url": "https://www.landlordtoday.co.uk/breaking-news/2026/12/landlords-short-changed-by-painfully-slow-tribunal-decisions/",
       "image": "https://www.landlordtoday.co.uk/wp-content/uploads/sites/3/shutterstock_1099722167-1.jpg",
-      "fallbackImage": "images/uk-home-lettings.jpg"
+      "fallbackImage": "images/south-downs-cottage.jpg"
     },
     {
       "id": "uk-news-a64112e07b",
@@ -90,18 +90,7 @@
       "publishedAt": "2026-12-29T00:04:00.000Z",
       "url": "https://www.lettingagenttoday.co.uk/breaking-news/2026/12/buy-to-let-borrowing-trends-signal-good-news-for-lettings-sector/",
       "image": "https://www.lettingagenttoday.co.uk/wp-content/uploads/sites/2/shutterstock_1141728644.jpg",
-      "fallbackImage": "images/south-downs-cottage.jpg"
-    },
-    {
-      "id": "uk-news-8054043d92",
-      "title": "AI for independent agencies at heart of free one day event",
-      "summary": "A free event for agents in February will include a session on how AI can transform the lettings sector. Ilya Drozdov, chief executive of Dwelly Group, will show agents where artificial intelligence (AI)…",
-      "source": "Letting Agent Today",
-      "category": "Market & Finance",
-      "publishedAt": "2026-12-29T00:03:00.000Z",
-      "url": "https://www.lettingagenttoday.co.uk/breaking-news/2026/12/ai-for-independent-agencies-at-heart-of-free-one-day-event/",
-      "image": "https://www.lettingagenttoday.co.uk/wp-content/uploads/sites/2/shutterstock_542934601.jpg",
-      "fallbackImage": "images/uk-home-lettings.jpg"
+      "fallbackImage": "images/semi-detached-rent.jpg"
     },
     {
       "id": "uk-news-996124d926",
@@ -112,6 +101,17 @@
       "publishedAt": "2026-12-29T00:03:00.000Z",
       "url": "https://www.landlordtoday.co.uk/breaking-news/2026/12/london-house-price-premium-falls-after-years-of-poor-performance/",
       "image": "https://www.landlordtoday.co.uk/wp-content/uploads/sites/3/shutterstock_509332225.jpg",
+      "fallbackImage": "images/uk-home-lettings.jpg"
+    },
+    {
+      "id": "uk-news-8054043d92",
+      "title": "AI for independent agencies at heart of free one day event",
+      "summary": "A free event for agents in February will include a session on how AI can transform the lettings sector. Ilya Drozdov, chief executive of Dwelly Group, will show agents where artificial intelligence (AI)…",
+      "source": "Letting Agent Today",
+      "category": "Market & Finance",
+      "publishedAt": "2026-12-29T00:03:00.000Z",
+      "url": "https://www.lettingagenttoday.co.uk/breaking-news/2026/12/ai-for-independent-agencies-at-heart-of-free-one-day-event/",
+      "image": "https://www.lettingagenttoday.co.uk/wp-content/uploads/sites/2/shutterstock_542934601.jpg",
       "fallbackImage": "images/south-downs-cottage.jpg"
     },
     {
@@ -126,15 +126,15 @@
       "fallbackImage": "images/about-home.jpg"
     },
     {
-      "id": "uk-news-9a8e27897f",
-      "title": "Welsh tax reforms risk creating uncertainty for property sector – Propertymark",
-      "summary": "An industry body has raised concerns over the Welsh government’s plans to reform the Welsh tax system, urging ministers to protect landlords. Propertymark has given evidence to the Senedd on the proposed…",
-      "source": "Property118",
-      "category": "Legislation",
+      "id": "uk-news-e510c4cefb",
+      "title": "Many renters set to move without knowing new regulations",
+      "summary": "Many renters may be planning their next move using old rules, it’s claimed. Months after the Renters Rights Act came into force in England, a survey of 2,000 UK renters found: Nearly half don’t know fixed…",
+      "source": "Landlord Today",
+      "category": "HMO & Licensing",
       "publishedAt": "2026-12-29T00:01:00.000Z",
-      "url": "https://www.property118.com/welsh-tax-reforms-risk-creating-uncertainty-for-property-sector-propertymark/",
-      "image": "https://www.property118.com/wp-content/uploads/2026/12/Welsh-Tax-Reform-in-the-Fog.png",
-      "fallbackImage": "images/english-brick-homes.jpg"
+      "url": "https://www.landlordtoday.co.uk/breaking-news/2026/12/many-renters-set-to-move-without-knowing-new-regulations/",
+      "image": "https://www.landlordtoday.co.uk/wp-content/uploads/sites/3/shutterstock_508251865-1.jpg",
+      "fallbackImage": "images/rent-to-rent-terrace.png"
     }
   ]
 }
