@@ -1,9 +1,20 @@
 {
-  "updatedAt": "2026-12-30T04:08:53.295Z",
+  "updatedAt": "2026-12-30T13:24:48.700Z",
   "provider": "Google News UK + Specialist UK Landlord Feeds",
   "scraperReference": "https://github.com/oxylabs/google-news-scraper",
   "articleCount": 12,
   "articles": [
+    {
+      "id": "uk-news-02e331626b",
+      "title": "Tribunal backs council crackdown on overcrowded HMOs",
+      "summary": "A council’s crackdown on landlords who try to squeeze too many tenants into unsuitable properties has been backed by a tribunal. An independent property tribunal upheld Ealing council’s decisions in two…",
+      "source": "Landlord Today",
+      "category": "HMO & Licensing",
+      "publishedAt": "2026-12-30T00:20:00.000Z",
+      "url": "https://www.landlordtoday.co.uk/breaking-news/2026/12/tribunal-backs-council-crackdown-on-overcrowded-hmos/",
+      "image": "https://www.landlordtoday.co.uk/wp-content/uploads/sites/3/shutterstock_1370634950.jpg",
+      "fallbackImage": "images/modern-apartment.jpg"
+    },
     {
       "id": "uk-news-fc1474012b",
       "title": "Tribunal cuts landlords’ rents by £350",
@@ -27,6 +38,17 @@
       "fallbackImage": "images/semi-detached-rent.jpg"
     },
     {
+      "id": "uk-news-067a2df8f1",
+      "title": "Council denies it’s a soft touch for landlords",
+      "summary": "A council is pledging to ‘up its game’ and no longer be taken as a soft touch by landlords. The leader of Liverpool City Council, Liam Robinson, included rogue landlords in his description of targets of a…",
+      "source": "Landlord Today",
+      "category": "HMO & Licensing",
+      "publishedAt": "2026-12-30T00:06:00.000Z",
+      "url": "https://www.landlordtoday.co.uk/breaking-news/2026/12/138880/",
+      "image": "https://www.landlordtoday.co.uk/wp-content/uploads/sites/3/shutterstock_622874000-1.jpg",
+      "fallbackImage": "images/modern-apartment.jpg"
+    },
+    {
       "id": "uk-news-b8f3e1bc36",
       "title": "Tenants divided over Renters’ Rights Act",
       "summary": "Despite landlords losing the right to evict under Section 21, 41% of tenants in England say the Renters’ Rights Act has done little or nothing to improve their security and stability. A survey of 11,624…",
@@ -38,6 +60,39 @@
       "fallbackImage": "images/landlord-guides-hero.png"
     },
     {
+      "id": "uk-news-a2bb585f5f",
+      "title": "Lettings agent sets up a ‘good landlord standard’",
+      "summary": "Since the Renters Rights Act came into force in May, practices that most landlords would never have used anyway are now illegal. But one lettings agent claims the new law has left a gap for those who have…",
+      "source": "Letting Agent Today",
+      "category": "Legislation",
+      "publishedAt": "2026-12-30T00:05:00.000Z",
+      "url": "https://www.lettingagenttoday.co.uk/breaking-news/2026/12/lettings-agent-sets-up-a-good-landlord-standard/",
+      "image": "https://www.lettingagenttoday.co.uk/wp-content/uploads/sites/2/shutterstock_693457645.jpg",
+      "fallbackImage": "images/landlord-guides-hero.png"
+    },
+    {
+      "id": "uk-news-a23ff089e2",
+      "title": "Statutory Succession in the PRS?",
+      "summary": "Imagine having a lovely sole tenant who has rented your property for the past five years. They have always paid their rent and looked after their home. Then sadly, they die. The post Statutory Succession in…",
+      "source": "Property118",
+      "category": "Market & Finance",
+      "publishedAt": "2026-12-30T00:04:00.000Z",
+      "url": "https://www.property118.com/statutory-succession-in-the-prs/",
+      "image": "https://www.property118.com/wp-content/uploads/2026/12/Metallic-Blue-Question-Mark.png",
+      "fallbackImage": "images/sussex-coast.jpg"
+    },
+    {
+      "id": "uk-news-b924b9c6e0",
+      "title": "Controversial lettings agency wants landlords to sign up",
+      "summary": "A local authority-run lettings agency which costs hundreds of thousands of pounds of council tax payers’ money, wants landlords to sign up to it. Shire Homes Lettings, a not-for-profit company owned by a…",
+      "source": "Landlord Today",
+      "category": "HMO & Licensing",
+      "publishedAt": "2026-12-30T00:04:00.000Z",
+      "url": "https://www.landlordtoday.co.uk/breaking-news/2026/12/controversial-lettings-agency-wants-landlords-to-sign-up/",
+      "image": "https://www.landlordtoday.co.uk/wp-content/uploads/sites/3/shutterstock_705724939.jpg",
+      "fallbackImage": "images/rent-to-rent-terrace.png"
+    },
+    {
       "id": "uk-news-00eae20eb4",
       "title": "Social housing landlord demands tougher e-bike safety standards",
       "summary": "A social landlord is calling for tougher safety standards for e-bikes and e-scooters, saying it has witnessed the risks of lithium-ion battery fires. Clarion Housing Group says it wants clearer warnings…",
@@ -46,7 +101,29 @@
       "publishedAt": "2026-12-30T00:03:00.000Z",
       "url": "https://www.property118.com/social-housing-landlord-demands-tougher-e-bike-safety-standards/",
       "image": "https://www.property118.com/wp-content/uploads/2026/02/e-bike-fire-2-scaled.jpeg",
-      "fallbackImage": "images/sussex-coast.jpg"
+      "fallbackImage": "images/south-downs-cottage.jpg"
+    },
+    {
+      "id": "uk-news-45fcde68d2",
+      "title": "Renters Rights Act reshapes property auction market",
+      "summary": "Stuart Collar-Brown, President of NAVA Propertymark, speaks out",
+      "source": "Letting Agent Today",
+      "category": "Legislation",
+      "publishedAt": "2026-12-30T00:03:00.000Z",
+      "url": "https://www.lettingagenttoday.co.uk/breaking-news/2026/12/renters-rights-act-reshapes-property-auction-market-2/",
+      "image": "https://www.lettingagenttoday.co.uk/wp-content/uploads/sites/2/shutterstock_1306034665.jpg",
+      "fallbackImage": "images/english-brick-homes.jpg"
+    },
+    {
+      "id": "uk-news-91f26fd445",
+      "title": "Tenants divided over benefits of Renters Rights Act",
+      "summary": "Tenants renting in England are polarised over whether or not the Renters Rights Act has actually given them more security and stability. That’s according to a new survey of 11,624 tenants in England…",
+      "source": "Landlord Today",
+      "category": "Legislation",
+      "publishedAt": "2026-12-30T00:02:00.000Z",
+      "url": "https://www.landlordtoday.co.uk/breaking-news/2026/12/tenants-divided-over-benefits-of-renters-rights-act/",
+      "image": "https://www.landlordtoday.co.uk/wp-content/uploads/sites/3/shutterstock_572763802.jpg",
+      "fallbackImage": "images/home-in-safe-hands.jpg"
     },
     {
       "id": "uk-news-11c67557d9",
@@ -57,84 +134,7 @@
       "publishedAt": "2026-12-30T00:01:00.000Z",
       "url": "https://www.property118.com/rental-market-faces-continued-supply-pressures-as-tenant-demand-rises/",
       "image": "https://www.property118.com/wp-content/uploads/2026/12/To-let-under-pressure.png",
-      "fallbackImage": "images/south-downs-cottage.jpg"
-    },
-    {
-      "id": "uk-news-3306f75ebe",
-      "title": "A fresh start for landlords in 2027",
-      "summary": "With Christmas over for another year and all eyes turned towards the New Year, could now be the ideal time to give yourself a fresh start by selling one or more of your buy-to-lets? 2026 was another tough…",
-      "source": "Property118",
-      "category": "Market & Finance",
-      "publishedAt": "2026-12-29T10:10:00.000Z",
-      "url": "https://www.property118.com/a-fresh-start-for-landlords-in-2027/",
-      "image": "https://www.property118.com/wp-content/uploads/2026/12/2027-Neon-Power-Button.png",
       "fallbackImage": "images/uk-home-lettings.jpg"
-    },
-    {
-      "id": "uk-news-f8817cb9de",
-      "title": "Landlords don’t need to raise rents if interest rates go up – claim",
-      "summary": "Research claims landlords will remain in profit even after substantial rate rises",
-      "source": "Landlord Today",
-      "category": "Market & Finance",
-      "publishedAt": "2026-12-29T00:20:00.000Z",
-      "url": "https://www.landlordtoday.co.uk/breaking-news/2026/12/landlords-dont-need-to-raise-rents-if-interest-rates-go-up-claim/",
-      "image": "https://www.landlordtoday.co.uk/wp-content/uploads/sites/3/shutterstock_2478761707.jpg",
-      "fallbackImage": "images/semi-detached-rent.jpg"
-    },
-    {
-      "id": "uk-news-bfb57cb066",
-      "title": "Landlords lose thousands of pounds as tribunal delays leave rent increases in limbo",
-      "summary": "Landlords are losing thousands of pounds in rental income as court delays prevent approved rent increases from taking effect, according to a report by The Telegraph. The newspaper reveals landlords have…",
-      "source": "Property118",
-      "category": "Legislation",
-      "publishedAt": "2026-12-29T00:10:00.000Z",
-      "url": "https://www.property118.com/landlords-lose-thousands-of-pounds-as-tribunal-delays-leave-rent-increases-in-limbo/",
-      "image": "https://www.property118.com/wp-content/uploads/2026/12/Cracked-Courthouse-with-Flying-50-Notes1.png",
-      "fallbackImage": "images/english-brick-homes.jpg"
-    },
-    {
-      "id": "uk-news-b6b29e166b",
-      "title": "Industry experts warn 12-month re-letting ban will worsen housing crisis",
-      "summary": "Property experts have warned that the 12-month re-letting ban is proving to be a “thorn in the side for landlords”, with perfectly good homes at risk of standing empty for a year amid an ongoing housing…",
-      "source": "Property118",
-      "category": "Market & Finance",
-      "publishedAt": "2026-12-29T00:10:00.000Z",
-      "url": "https://www.property118.com/industry-experts-warn-12-month-re-letting-ban-will-worsen-housing-crisis/",
-      "image": "https://www.property118.com/wp-content/uploads/2026/12/Home-on-a-12-Month-Pause.png",
-      "fallbackImage": "images/semi-detached-rent.jpg"
-    },
-    {
-      "id": "uk-news-d7bdb079c1",
-      "title": "Landlords short changed by painfully slow Tribunal decisions",
-      "summary": "Landlords lose income even when a tribunal approves a rent rise in full, because the higher rent cannot be backdated to the date in their notice. This is according to rental housing software company…",
-      "source": "Landlord Today",
-      "category": "Market & Finance",
-      "publishedAt": "2026-12-29T00:07:00.000Z",
-      "url": "https://www.landlordtoday.co.uk/breaking-news/2026/12/landlords-short-changed-by-painfully-slow-tribunal-decisions/",
-      "image": "https://www.landlordtoday.co.uk/wp-content/uploads/sites/3/shutterstock_1099722167-1.jpg",
-      "fallbackImage": "images/sussex-coast.jpg"
-    },
-    {
-      "id": "uk-news-a64112e07b",
-      "title": "Will 2027 be a better year? asks UK’s senior lettings agent",
-      "summary": "This article by Kim Lidbury, president of ARLA Propertymark",
-      "source": "Letting Agent Today",
-      "category": "Market & Finance",
-      "publishedAt": "2026-12-29T00:06:00.000Z",
-      "url": "https://www.lettingagenttoday.co.uk/breaking-news/2026/12/arla-boss-asks-will-2027-give-tenants-a-better-deal/",
-      "image": "https://www.lettingagenttoday.co.uk/wp-content/uploads/sites/2/shutterstock_2784409649-scaled.jpg",
-      "fallbackImage": "images/sussex-coast.jpg"
-    },
-    {
-      "id": "uk-news-4c4ee073bd",
-      "title": "Will it be worth investing in HMOs in the future?",
-      "summary": "For many years, houses in multiple occupation (HMOs) have been regarded as one of the more profitable forms of residential property investment. Although they required considerably more management than…",
-      "source": "Property118",
-      "category": "HMO & Licensing",
-      "publishedAt": "2026-12-29T00:05:00.000Z",
-      "url": "https://www.property118.com/will-it-be-worth-investing-in-hmos-in-the-future/",
-      "image": "https://www.property118.com/wp-content/uploads/2026/12/HMO-Investment-Returns-Concept.png",
-      "fallbackImage": "images/rent-to-rent-terrace.png"
     }
   ]
 }
