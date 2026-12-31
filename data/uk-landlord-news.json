@@ -1,9 +1,20 @@
 {
-  "updatedAt": "2026-12-30T13:24:48.700Z",
+  "updatedAt": "2026-12-31T00:08:01.771Z",
   "provider": "Google News UK + Specialist UK Landlord Feeds",
   "scraperReference": "https://github.com/oxylabs/google-news-scraper",
   "articleCount": 12,
   "articles": [
+    {
+      "id": "uk-news-adb19fe63f",
+      "title": "Rents tipped to rise 3.5% in 2027",
+      "summary": "Landlords could see rents on new lets rise by around 3.5% in 2027, with fewer homes coming back onto the market as tenants stay put for longer. The president of ARLA Propertymark, Kim Lidbury, says higher…",
+      "source": "Property118",
+      "category": "Market & Finance",
+      "publishedAt": "2026-12-31T00:07:00.000Z",
+      "url": "https://www.property118.com/rents-tipped-to-rise-3-5-in-2027/",
+      "image": "https://www.property118.com/wp-content/uploads/2026/10/Holding-Back-Rising-Rents.png",
+      "fallbackImage": "images/uk-home-lettings.jpg"
+    },
     {
       "id": "uk-news-02e331626b",
       "title": "Tribunal backs council crackdown on overcrowded HMOs",
@@ -13,7 +24,7 @@
       "publishedAt": "2026-12-30T00:20:00.000Z",
       "url": "https://www.landlordtoday.co.uk/breaking-news/2026/12/tribunal-backs-council-crackdown-on-overcrowded-hmos/",
       "image": "https://www.landlordtoday.co.uk/wp-content/uploads/sites/3/shutterstock_1370634950.jpg",
-      "fallbackImage": "images/modern-apartment.jpg"
+      "fallbackImage": "images/rent-to-rent-terrace.png"
     },
     {
       "id": "uk-news-fc1474012b",
@@ -24,7 +35,7 @@
       "publishedAt": "2026-12-30T00:10:00.000Z",
       "url": "https://www.property118.com/tribunal-cuts-landlords-rents-by-350/",
       "image": "https://www.property118.com/wp-content/uploads/2026/09/ChatGPT-Image-Sep-2-2026-09_10_55-AM.png",
-      "fallbackImage": "images/uk-home-lettings.jpg"
+      "fallbackImage": "images/semi-detached-rent.jpg"
     },
     {
       "id": "uk-news-2bbc7959ba",
@@ -35,7 +46,7 @@
       "publishedAt": "2026-12-30T00:07:00.000Z",
       "url": "https://www.property118.com/tenants-reluctant-to-move-as-rental-market-pressures-persist/",
       "image": "https://www.property118.com/wp-content/uploads/2026/12/Chained-Suitcase-in-Doorway.png",
-      "fallbackImage": "images/semi-detached-rent.jpg"
+      "fallbackImage": "images/sussex-coast.jpg"
     },
     {
       "id": "uk-news-067a2df8f1",
@@ -68,7 +79,7 @@
       "publishedAt": "2026-12-30T00:05:00.000Z",
       "url": "https://www.lettingagenttoday.co.uk/breaking-news/2026/12/lettings-agent-sets-up-a-good-landlord-standard/",
       "image": "https://www.lettingagenttoday.co.uk/wp-content/uploads/sites/2/shutterstock_693457645.jpg",
-      "fallbackImage": "images/landlord-guides-hero.png"
+      "fallbackImage": "images/home-in-safe-hands.jpg"
     },
     {
       "id": "uk-news-a23ff089e2",
@@ -79,7 +90,7 @@
       "publishedAt": "2026-12-30T00:04:00.000Z",
       "url": "https://www.property118.com/statutory-succession-in-the-prs/",
       "image": "https://www.property118.com/wp-content/uploads/2026/12/Metallic-Blue-Question-Mark.png",
-      "fallbackImage": "images/sussex-coast.jpg"
+      "fallbackImage": "images/south-downs-cottage.jpg"
     },
     {
       "id": "uk-news-b924b9c6e0",
@@ -90,7 +101,7 @@
       "publishedAt": "2026-12-30T00:04:00.000Z",
       "url": "https://www.landlordtoday.co.uk/breaking-news/2026/12/controversial-lettings-agency-wants-landlords-to-sign-up/",
       "image": "https://www.landlordtoday.co.uk/wp-content/uploads/sites/3/shutterstock_705724939.jpg",
-      "fallbackImage": "images/rent-to-rent-terrace.png"
+      "fallbackImage": "images/uk-home-rent.jpg"
     },
     {
       "id": "uk-news-00eae20eb4",
@@ -101,7 +112,7 @@
       "publishedAt": "2026-12-30T00:03:00.000Z",
       "url": "https://www.property118.com/social-housing-landlord-demands-tougher-e-bike-safety-standards/",
       "image": "https://www.property118.com/wp-content/uploads/2026/02/e-bike-fire-2-scaled.jpeg",
-      "fallbackImage": "images/south-downs-cottage.jpg"
+      "fallbackImage": "images/uk-home-lettings.jpg"
     },
     {
       "id": "uk-news-45fcde68d2",
@@ -123,18 +134,7 @@
       "publishedAt": "2026-12-30T00:02:00.000Z",
       "url": "https://www.landlordtoday.co.uk/breaking-news/2026/12/tenants-divided-over-benefits-of-renters-rights-act/",
       "image": "https://www.landlordtoday.co.uk/wp-content/uploads/sites/3/shutterstock_572763802.jpg",
-      "fallbackImage": "images/home-in-safe-hands.jpg"
-    },
-    {
-      "id": "uk-news-11c67557d9",
-      "title": "Rental market faces continued supply pressures as tenant demand rises",
-      "summary": "As the year draws to a close, tenant demand remains high as rental supply continues to fall amid growing pressures on landlords, claims an industry body. According to Propertymark’s Housing Insight report,…",
-      "source": "Property118",
-      "category": "Market & Finance",
-      "publishedAt": "2026-12-30T00:01:00.000Z",
-      "url": "https://www.property118.com/rental-market-faces-continued-supply-pressures-as-tenant-demand-rises/",
-      "image": "https://www.property118.com/wp-content/uploads/2026/12/To-let-under-pressure.png",
-      "fallbackImage": "images/uk-home-lettings.jpg"
+      "fallbackImage": "images/landlord-guides-hero.png"
     }
   ]
 }
