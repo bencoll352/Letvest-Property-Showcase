@@ -1,9 +1,20 @@
 {
-  "updatedAt": "2026-12-31T00:08:01.771Z",
+  "updatedAt": "2026-12-31T04:20:13.085Z",
   "provider": "Google News UK + Specialist UK Landlord Feeds",
   "scraperReference": "https://github.com/oxylabs/google-news-scraper",
   "articleCount": 12,
   "articles": [
+    {
+      "id": "uk-news-a7e1b3b0bb",
+      "title": "NRLA’s landlord database legal challenge remains open",
+      "summary": "While landlords in England have secured assurances that their home addresses and contact details will be kept off the public version of the Landlord Database, one organisation warns that further legal…",
+      "source": "Property118",
+      "category": "Legislation",
+      "publishedAt": "2026-12-31T00:12:00.000Z",
+      "url": "https://www.property118.com/nrlas-landlord-database-legal-challenge-remains-open/",
+      "image": "https://www.property118.com/wp-content/uploads/2026/12/Secure-Landlord-Database-Shield.png",
+      "fallbackImage": "images/landlord-guides-hero.png"
+    },
     {
       "id": "uk-news-adb19fe63f",
       "title": "Rents tipped to rise 3.5% in 2027",
@@ -68,7 +79,7 @@
       "publishedAt": "2026-12-30T00:05:00.000Z",
       "url": "https://www.property118.com/tenants-divided-over-renters-rights-act/",
       "image": "https://www.property118.com/wp-content/uploads/2026/10/The-Renters-Rights-Divide.png",
-      "fallbackImage": "images/landlord-guides-hero.png"
+      "fallbackImage": "images/english-brick-homes.jpg"
     },
     {
       "id": "uk-news-a2bb585f5f",
@@ -79,7 +90,18 @@
       "publishedAt": "2026-12-30T00:05:00.000Z",
       "url": "https://www.lettingagenttoday.co.uk/breaking-news/2026/12/lettings-agent-sets-up-a-good-landlord-standard/",
       "image": "https://www.lettingagenttoday.co.uk/wp-content/uploads/sites/2/shutterstock_693457645.jpg",
-      "fallbackImage": "images/home-in-safe-hands.jpg"
+      "fallbackImage": "images/english-brick-homes.jpg"
+    },
+    {
+      "id": "uk-news-b924b9c6e0",
+      "title": "Controversial lettings agency wants landlords to sign up",
+      "summary": "A local authority-run lettings agency which costs hundreds of thousands of pounds of council tax payers’ money, wants landlords to sign up to it. Shire Homes Lettings, a not-for-profit company owned by a…",
+      "source": "Landlord Today",
+      "category": "HMO & Licensing",
+      "publishedAt": "2026-12-30T00:04:00.000Z",
+      "url": "https://www.landlordtoday.co.uk/breaking-news/2026/12/controversial-lettings-agency-wants-landlords-to-sign-up/",
+      "image": "https://www.landlordtoday.co.uk/wp-content/uploads/sites/3/shutterstock_705724939.jpg",
+      "fallbackImage": "images/modern-apartment.jpg"
     },
     {
       "id": "uk-news-a23ff089e2",
@@ -91,17 +113,6 @@
       "url": "https://www.property118.com/statutory-succession-in-the-prs/",
       "image": "https://www.property118.com/wp-content/uploads/2026/12/Metallic-Blue-Question-Mark.png",
       "fallbackImage": "images/south-downs-cottage.jpg"
-    },
-    {
-      "id": "uk-news-b924b9c6e0",
-      "title": "Controversial lettings agency wants landlords to sign up",
-      "summary": "A local authority-run lettings agency which costs hundreds of thousands of pounds of council tax payers’ money, wants landlords to sign up to it. Shire Homes Lettings, a not-for-profit company owned by a…",
-      "source": "Landlord Today",
-      "category": "HMO & Licensing",
-      "publishedAt": "2026-12-30T00:04:00.000Z",
-      "url": "https://www.landlordtoday.co.uk/breaking-news/2026/12/controversial-lettings-agency-wants-landlords-to-sign-up/",
-      "image": "https://www.landlordtoday.co.uk/wp-content/uploads/sites/3/shutterstock_705724939.jpg",
-      "fallbackImage": "images/uk-home-rent.jpg"
     },
     {
       "id": "uk-news-00eae20eb4",
@@ -123,17 +134,6 @@
       "publishedAt": "2026-12-30T00:03:00.000Z",
       "url": "https://www.lettingagenttoday.co.uk/breaking-news/2026/12/renters-rights-act-reshapes-property-auction-market-2/",
       "image": "https://www.lettingagenttoday.co.uk/wp-content/uploads/sites/2/shutterstock_1306034665.jpg",
-      "fallbackImage": "images/english-brick-homes.jpg"
-    },
-    {
-      "id": "uk-news-91f26fd445",
-      "title": "Tenants divided over benefits of Renters Rights Act",
-      "summary": "Tenants renting in England are polarised over whether or not the Renters Rights Act has actually given them more security and stability. That’s according to a new survey of 11,624 tenants in England…",
-      "source": "Landlord Today",
-      "category": "Legislation",
-      "publishedAt": "2026-12-30T00:02:00.000Z",
-      "url": "https://www.landlordtoday.co.uk/breaking-news/2026/12/tenants-divided-over-benefits-of-renters-rights-act/",
-      "image": "https://www.landlordtoday.co.uk/wp-content/uploads/sites/3/shutterstock_572763802.jpg",
       "fallbackImage": "images/landlord-guides-hero.png"
     }
   ]
