@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T13:40:29.828Z",
+  "updatedAt": "2026-12-31T22:57:10.155Z",
   "provider": "Google News UK + Specialist UK Landlord Feeds",
   "scraperReference": "https://github.com/oxylabs/google-news-scraper",
   "articleCount": 12,
@@ -57,7 +57,7 @@
       "publishedAt": "2026-12-31T00:30:00.000Z",
       "url": "https://www.landlordtoday.co.uk/breaking-news/2026/12/i-want-to-meet-with-government-to-discuss-lettings-plea-from-industry-leader/",
       "image": "https://www.landlordtoday.co.uk/wp-content/uploads/sites/3/shutterstock_2465605331.jpg",
-      "fallbackImage": "images/south-downs-cottage.jpg"
+      "fallbackImage": "images/semi-detached-rent.jpg"
     },
     {
       "id": "uk-news-c8fcda4fe8",
@@ -68,7 +68,7 @@
       "publishedAt": "2026-12-31T00:20:00.000Z",
       "url": "https://www.lettingagenttoday.co.uk/breaking-news/2026/12/letting-agents-must-prove-their-value-in-2027/",
       "image": "https://www.lettingagenttoday.co.uk/wp-content/uploads/sites/2/shutterstock_2784409649-scaled.jpg",
-      "fallbackImage": "images/sussex-coast.jpg"
+      "fallbackImage": "images/semi-detached-rent.jpg"
     },
     {
       "id": "uk-news-a7e1b3b0bb",
@@ -123,7 +123,7 @@
       "publishedAt": "2026-12-31T00:02:00.000Z",
       "url": "https://www.landlordtoday.co.uk/breaking-news/2026/12/renters-rights-act-impact-less-than-expected-so-far-at-least/",
       "image": "https://www.landlordtoday.co.uk/wp-content/uploads/sites/3/shutterstock_625746086.jpg",
-      "fallbackImage": "images/home-in-safe-hands.jpg"
+      "fallbackImage": "images/english-brick-homes.jpg"
     },
     {
       "id": "uk-news-0d5f6da6b8",
@@ -134,7 +134,7 @@
       "publishedAt": "2026-12-31T00:01:00.000Z",
       "url": "https://www.landlordtoday.co.uk/breaking-news/2026/12/housing-market-grinds-to-a-halt-as-2026-ends/",
       "image": "https://www.landlordtoday.co.uk/wp-content/uploads/sites/3/shutterstock_1370634950.jpg",
-      "fallbackImage": "images/sussex-coast.jpg"
+      "fallbackImage": "images/uk-home-lettings.jpg"
     }
   ]
 }
