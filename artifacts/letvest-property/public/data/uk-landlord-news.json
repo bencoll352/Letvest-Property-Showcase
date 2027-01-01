@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T14:10:48.315Z",
+  "updatedAt": "2027-01-01T23:00:10.280Z",
   "provider": "Google News UK + Specialist UK Landlord Feeds",
   "scraperReference": "https://github.com/oxylabs/google-news-scraper",
   "articleCount": 12,
@@ -68,7 +68,7 @@
       "publishedAt": "2026-12-31T00:30:00.000Z",
       "url": "https://www.landlordtoday.co.uk/breaking-news/2026/12/i-want-to-meet-with-government-to-discuss-lettings-plea-from-industry-leader/",
       "image": "https://www.landlordtoday.co.uk/wp-content/uploads/sites/3/shutterstock_2465605331.jpg",
-      "fallbackImage": "images/sussex-coast.jpg"
+      "fallbackImage": "images/semi-detached-rent.jpg"
     },
     {
       "id": "uk-news-c8fcda4fe8",
@@ -104,6 +104,17 @@
       "fallbackImage": "images/south-downs-cottage.jpg"
     },
     {
+      "id": "uk-news-b015e26bf0",
+      "title": "Lettings acquisition is peg for agency’s growth plans",
+      "summary": "A regional agency says it anticipates rapid growth in the year ahead following a lettings acquisition and new PropTech investment. Hull-based Oscars says it’s also launched a new user-friendly website and…",
+      "source": "Letting Agent Today",
+      "category": "Market & Finance",
+      "publishedAt": "2026-12-31T00:03:00.000Z",
+      "url": "https://www.lettingagenttoday.co.uk/breaking-news/2026/12/lettings-acquisition-is-peg-for-agencys-growth-plans/",
+      "image": "https://www.lettingagenttoday.co.uk/wp-content/uploads/sites/2/shutterstock_1117572671-2.jpg",
+      "fallbackImage": "images/south-downs-cottage.jpg"
+    },
+    {
       "id": "uk-news-e345ad770c",
       "title": "Database impact assessment results released at last",
       "summary": "The government has published the data protection impact assessment for its Private Rented Sector Database. This has been at the centre of a controversy with concerns over how the government intends to…",
@@ -115,17 +126,6 @@
       "fallbackImage": "images/home-in-safe-hands.jpg"
     },
     {
-      "id": "uk-news-b015e26bf0",
-      "title": "Lettings acquisition is peg for agency’s growth plans",
-      "summary": "A regional agency says it anticipates rapid growth in the year ahead following a lettings acquisition and new PropTech investment. Hull-based Oscars says it’s also launched a new user-friendly website and…",
-      "source": "Letting Agent Today",
-      "category": "Market & Finance",
-      "publishedAt": "2026-12-31T00:03:00.000Z",
-      "url": "https://www.lettingagenttoday.co.uk/breaking-news/2026/12/lettings-acquisition-is-peg-for-agencys-growth-plans/",
-      "image": "https://www.lettingagenttoday.co.uk/wp-content/uploads/sites/2/shutterstock_1117572671-2.jpg",
-      "fallbackImage": "images/semi-detached-rent.jpg"
-    },
-    {
       "id": "uk-news-f1e5b392bc",
       "title": "Renters Rights Act impact less than expected – so far at least",
       "summary": "The fast-growing Lomond group of lettings agencies has analysed its rental data",
@@ -134,7 +134,7 @@
       "publishedAt": "2026-12-31T00:02:00.000Z",
       "url": "https://www.landlordtoday.co.uk/breaking-news/2026/12/renters-rights-act-impact-less-than-expected-so-far-at-least/",
       "image": "https://www.landlordtoday.co.uk/wp-content/uploads/sites/3/shutterstock_625746086.jpg",
-      "fallbackImage": "images/english-brick-homes.jpg"
+      "fallbackImage": "images/landlord-guides-hero.png"
     }
   ]
 }
