@@ -1,9 +1,20 @@
 {
-  "updatedAt": "2027-01-01T04:39:02.686Z",
+  "updatedAt": "2027-01-01T14:10:48.315Z",
   "provider": "Google News UK + Specialist UK Landlord Feeds",
   "scraperReference": "https://github.com/oxylabs/google-news-scraper",
   "articleCount": 12,
   "articles": [
+    {
+      "id": "uk-news-74369fcd74",
+      "title": "HAPPY NEW YEAR FROM PROPERTY118 – What are your plans for 2027?",
+      "summary": "Happy New Year! Over the festive season, you may well have been contemplating your plans for 2027. For many landlords, deciding whether to buy, sell, hold, refinance or restructure is inevitably part of…",
+      "source": "Property118",
+      "category": "Market & Finance",
+      "publishedAt": "2027-01-01T08:00:00.000Z",
+      "url": "https://www.property118.com/how-tenant-collaboration-massively-improves-property-sales-and-minimises-rental-voids/",
+      "image": "https://www.property118.com/wp-content/uploads/2027/01/Golden-Compass-New-Year-2027-Ornament.png",
+      "fallbackImage": "images/uk-home-lettings.jpg"
+    },
     {
       "id": "uk-news-250af1b088",
       "title": "Government plans to cross-check landlord database records",
@@ -35,7 +46,7 @@
       "publishedAt": "2026-12-31T09:42:00.000Z",
       "url": "https://www.property118.com/property118s-most-memorable-readers-questions-of-2026/",
       "image": "https://www.property118.com/wp-content/uploads/2025/08/cropped-Landlord-Questions-1-dave.jpg",
-      "fallbackImage": "images/uk-home-lettings.jpg"
+      "fallbackImage": "images/semi-detached-rent.jpg"
     },
     {
       "id": "uk-news-149119d457",
@@ -46,7 +57,7 @@
       "publishedAt": "2026-12-31T09:17:00.000Z",
       "url": "https://www.property118.com/why-good-tenants-will-suffer-in-2027/",
       "image": "https://www.property118.com/wp-content/uploads/2026/05/landlord-Crusader.png",
-      "fallbackImage": "images/semi-detached-rent.jpg"
+      "fallbackImage": "images/sussex-coast.jpg"
     },
     {
       "id": "uk-news-86fba6e8fd",
@@ -57,7 +68,7 @@
       "publishedAt": "2026-12-31T00:30:00.000Z",
       "url": "https://www.landlordtoday.co.uk/breaking-news/2026/12/i-want-to-meet-with-government-to-discuss-lettings-plea-from-industry-leader/",
       "image": "https://www.landlordtoday.co.uk/wp-content/uploads/sites/3/shutterstock_2465605331.jpg",
-      "fallbackImage": "images/uk-home-lettings.jpg"
+      "fallbackImage": "images/sussex-coast.jpg"
     },
     {
       "id": "uk-news-c8fcda4fe8",
@@ -68,7 +79,7 @@
       "publishedAt": "2026-12-31T00:20:00.000Z",
       "url": "https://www.lettingagenttoday.co.uk/breaking-news/2026/12/letting-agents-must-prove-their-value-in-2027/",
       "image": "https://www.lettingagenttoday.co.uk/wp-content/uploads/sites/2/shutterstock_2784409649-scaled.jpg",
-      "fallbackImage": "images/semi-detached-rent.jpg"
+      "fallbackImage": "images/uk-home-lettings.jpg"
     },
     {
       "id": "uk-news-a7e1b3b0bb",
@@ -90,7 +101,18 @@
       "publishedAt": "2026-12-31T00:07:00.000Z",
       "url": "https://www.property118.com/rents-tipped-to-rise-3-5-in-2027/",
       "image": "https://www.property118.com/wp-content/uploads/2026/10/Holding-Back-Rising-Rents.png",
-      "fallbackImage": "images/sussex-coast.jpg"
+      "fallbackImage": "images/south-downs-cottage.jpg"
+    },
+    {
+      "id": "uk-news-e345ad770c",
+      "title": "Database impact assessment results released at last",
+      "summary": "The government has published the data protection impact assessment for its Private Rented Sector Database. This has been at the centre of a controversy with concerns over how the government intends to…",
+      "source": "Landlord Today",
+      "category": "Legislation",
+      "publishedAt": "2026-12-31T00:03:00.000Z",
+      "url": "https://www.landlordtoday.co.uk/breaking-news/2026/12/government-releases-database-impact-assessment-at-last/",
+      "image": "https://www.landlordtoday.co.uk/wp-content/uploads/sites/3/shutterstock_302793251.jpg",
+      "fallbackImage": "images/home-in-safe-hands.jpg"
     },
     {
       "id": "uk-news-b015e26bf0",
@@ -101,40 +123,18 @@
       "publishedAt": "2026-12-31T00:03:00.000Z",
       "url": "https://www.lettingagenttoday.co.uk/breaking-news/2026/12/lettings-acquisition-is-peg-for-agencys-growth-plans/",
       "image": "https://www.lettingagenttoday.co.uk/wp-content/uploads/sites/2/shutterstock_1117572671-2.jpg",
-      "fallbackImage": "images/sussex-coast.jpg"
+      "fallbackImage": "images/semi-detached-rent.jpg"
     },
     {
-      "id": "uk-news-dc19c4e959",
-      "title": "Cautious optimism heading into 2027 says Propertymark CEO",
-      "summary": "Overall, 2026 has been a year of resilience and adjustment for the housing market. While transaction levels have remained broadly comparable with the previous year, conditions for buyers, sellers and the…",
-      "source": "Letting Agent Today",
+      "id": "uk-news-f1e5b392bc",
+      "title": "Renters Rights Act impact less than expected – so far at least",
+      "summary": "The fast-growing Lomond group of lettings agencies has analysed its rental data",
+      "source": "Landlord Today",
       "category": "Legislation",
-      "publishedAt": "2026-12-31T00:00:00.000Z",
-      "url": "https://www.lettingagenttoday.co.uk/breaking-news/2026/12/cautious-optimism-heading-into-2027-says-propertymark-ceo/",
-      "image": "https://www.lettingagenttoday.co.uk/wp-content/uploads/sites/2/shutterstock_2855655181.jpg",
-      "fallbackImage": "images/home-in-safe-hands.jpg"
-    },
-    {
-      "id": "uk-news-fc1474012b",
-      "title": "Tribunal cuts landlords’ rents by £350",
-      "summary": "Two landlords have been ordered to cut their rents by £350 a month despite their tenants being willing to carry on paying the existing rent. The Telegraph reports that tenants in two London flats had…",
-      "source": "Property118",
-      "category": "Market & Finance",
-      "publishedAt": "2026-12-30T00:10:00.000Z",
-      "url": "https://www.property118.com/tribunal-cuts-landlords-rents-by-350/",
-      "image": "https://www.property118.com/wp-content/uploads/2026/09/ChatGPT-Image-Sep-2-2026-09_10_55-AM.png",
-      "fallbackImage": "images/south-downs-cottage.jpg"
-    },
-    {
-      "id": "uk-news-2bbc7959ba",
-      "title": "Tenants reluctant to move as rental market pressures persist",
-      "summary": "Renters are choosing to stay put rather than re-entering the competitive rental market, according to new research. Data from estate agents Lomond reveals that, despite the move to periodic tenancies…",
-      "source": "Property118",
-      "category": "Market & Finance",
-      "publishedAt": "2026-12-30T00:07:00.000Z",
-      "url": "https://www.property118.com/tenants-reluctant-to-move-as-rental-market-pressures-persist/",
-      "image": "https://www.property118.com/wp-content/uploads/2026/12/Chained-Suitcase-in-Doorway.png",
-      "fallbackImage": "images/uk-home-lettings.jpg"
+      "publishedAt": "2026-12-31T00:02:00.000Z",
+      "url": "https://www.landlordtoday.co.uk/breaking-news/2026/12/renters-rights-act-impact-less-than-expected-so-far-at-least/",
+      "image": "https://www.landlordtoday.co.uk/wp-content/uploads/sites/3/shutterstock_625746086.jpg",
+      "fallbackImage": "images/english-brick-homes.jpg"
     }
   ]
 }
