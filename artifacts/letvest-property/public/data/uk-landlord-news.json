@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T04:02:30.693Z",
+  "updatedAt": "2027-01-02T12:48:02.478Z",
   "provider": "Google News UK + Specialist UK Landlord Feeds",
   "scraperReference": "https://github.com/oxylabs/google-news-scraper",
   "articleCount": 12,
@@ -68,7 +68,7 @@
       "publishedAt": "2026-12-31T00:30:00.000Z",
       "url": "https://www.landlordtoday.co.uk/breaking-news/2026/12/i-want-to-meet-with-government-to-discuss-lettings-plea-from-industry-leader/",
       "image": "https://www.landlordtoday.co.uk/wp-content/uploads/sites/3/shutterstock_2465605331.jpg",
-      "fallbackImage": "images/semi-detached-rent.jpg"
+      "fallbackImage": "images/south-downs-cottage.jpg"
     },
     {
       "id": "uk-news-c8fcda4fe8",
